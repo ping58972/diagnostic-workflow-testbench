@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diagnostic-workflow-testbench"
+version = "0.1.0"
+description = "Requirements-driven verification of a synthetic diagnostic workflow"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+test = ["pytest==9.0.1", "hypothesis==6.148.2", "pytest-cov==7.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["requirement(*ids): requirement identifiers covered by this test"]

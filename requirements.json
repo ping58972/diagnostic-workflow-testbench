@@ -1,0 +1,10 @@
+{
+  "REQ-BOOT": "A run requires initialization, a loaded cartridge, and READY state.",
+  "REQ-DOOR": "An open door blocks start and interrupts an active run without a result.",
+  "REQ-EXPIRY": "Cartridge expiry is exclusive at start and completion.",
+  "REQ-CAPACITY": "Result count never exceeds the configured positive capacity.",
+  "REQ-ID": "Synthetic sample identifiers are validated and completed identifiers cannot repeat.",
+  "REQ-COMPLETE": "A completed cycle produces exactly one immutable result.",
+  "REQ-RECOVERY": "Fault reset requires a closed door and restores READY.",
+  "REQ-ATOMIC": "Rejected start commands preserve result contents and workflow state."
+}
