@@ -4,11 +4,9 @@ A Python verification project for a synthetic diagnostic-analyzer workflow. It c
 
 The engineering question is whether an analyzer can start, finish, or recover only when its preconditions hold. Tests exercise door interlocks, cartridge expiry, finite result storage, identifiers, state transitions, and immutable results.
 
-## Role alignment
+## Architecture and skills
 
-Werfen's Software Test Engineer I posting emphasizes automated/manual tests, software features, maintainability, quality practices, documentation, and multiple programming languages. This project demonstrates requirements-based test design in a diagnostics-inspired setting. [Role 2026-11400](https://careers-werfen.icims.com/jobs/11400/software-test-engineer-i/job)
-
-| Requested skill | Evidence |
+| Area | Evidence |
 | --- | --- |
 | Software features and architecture | Encapsulated analyzer state machine, immutable result objects, and an injected clock. |
 | Automated testing frameworks | pytest fixtures, parametrization, custom requirement markers, and Hypothesis stateful testing. |
@@ -16,8 +14,6 @@ Werfen's Software Test Engineer I posting emphasizes automated/manual tests, sof
 | Defect identification and regression testing | Tests detect door-interlock, expiry-boundary, and capacity off-by-one mutants. |
 | Test procedures and documentation | Manual procedures, risk priorities, expected outcomes, and defect evidence. |
 | Version control and reproducibility | Git repository, pinned direct test dependencies, Python package metadata, and a Docker runner. |
-
-Werfen develops specialized diagnostics and laboratory connectivity products. The simulated workflow provides a relevant context for demonstrating software verification. [Werfen North America](https://www.werfen.com/na/en)
 
 ## Setup and demo
 
